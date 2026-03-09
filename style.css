@@ -1,0 +1,56 @@
+
+body{
+font-family: Arial;
+text-align: center;
+background: #f4f4f4;
+margin: 0;
+}
+
+header{
+background: #25D366;
+color: white;
+padding: 20px;
+}
+
+nav a{
+margin: 10px;
+color: white;
+text-decoration: none;
+font-weight: bold;
+}
+
+main{
+background: white;
+max-width: 600px;
+margin: 40px auto;
+padding: 30px;
+border-radius: 10px;
+}
+
+input, textarea{
+width: 80%;
+padding: 10px;
+margin: 10px;
+}
+
+button{
+background: #25D366;
+color: white;
+padding: 12px 20px;
+border: none;
+cursor: pointer;
+}
+
+.btn{
+display:inline-block;
+padding:15px;
+background:#25D366;
+color:white;
+text-decoration:none;
+border-radius:8px;
+}
+
+footer{
+margin-top:40px;
+padding:20px;
+}
