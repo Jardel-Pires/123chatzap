@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gerador de Link WhatsApp - ChatZap</title>
+
+<meta name="description" content="Crie links diretos para WhatsApp rapidamente">
+
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6552419472571253"
+crossorigin="anonymous"></script>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f4f4f4;
+margin:0;
+text-align:center;
+}
+
+header{
+background:#25D366;
+color:white;
+padding:20px;
+}
+
+.container{
+background:white;
+max-width:600px;
+margin:30px auto;
+padding:30px;
+border-radius:10px;
+}
+
+input, textarea{
+width:90%;
+padding:10px;
+margin:10px;
+}
+
+button{
+background:#25D366;
+color:white;
+border:none;
+padding:12px 20px;
+cursor:pointer;
+}
+
+.ads{
+margin:40px auto;
+text-align:center;
+}
+
+footer{
+background:#eee;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Gerador de Link WhatsApp</h1>
+
+<p>Crie um link direto para iniciar conversa no WhatsApp</p>
+
+</header>
+
+<!-- ANÚNCIO TOPO -->
+
+<div class="ads">
+
+<ins class="adsbygoogle"
+style="display:block"
+data-ad-client="ca-pub-6552419472571253"
+data-ad-slot="1234567890"
+data-ad-format="auto"
+data-full-width-responsive="true"></ins>
+
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
+</div>
+
+<div class="container">
+
+<h2>Criar Link</h2>
+
+<input type="text" id="numero" placeholder="Digite o número com DDD">
+
+<textarea id="mensagem" placeholder="Digite a mensagem"></textarea>
+
+<br>
+
+<button onclick="gerarLink()">Gerar Link</button>
+
+<p id="resultado"></p>
+
+</div>
+
+<!-- ANÚNCIO MEIO -->
+
+<div class="ads">
+
+<ins class="adsbygoogle"
+style="display:block"
+data-ad-client="ca-pub-6552419472571253"
+data-ad-slot="1234567890"
+data-ad-format="auto"
+data-full-width-responsive="true"></ins>
+
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
+</div>
+
+<div class="container">
+
+<h2>Como usar</h2>
+
+<p>
+Digite o número do WhatsApp com DDD e escreva uma mensagem.
+Clique em gerar link e compartilhe com seus clientes.
+</p>
+
+</div>
+
+<!-- ANÚNCIO FINAL -->
+
+<div class="ads">
+
+<ins class="adsbygoogle"
+style="display:block"
+data-ad-client="ca-pub-6552419472571253"
+data-ad-slot="1234567890"
+data-ad-format="auto"
+data-full-width-responsive="true"></ins>
+
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
+</div>
+
+<footer>
+
+<p>© 2026 ChatZap</p>
+
+</footer>
+
+<script>
+
+function gerarLink(){
+
+var numero = document.getElementById("numero").value
+var mensagem = document.getElementById("mensagem").value
+
+var texto = encodeURIComponent(mensagem)
+
+var link = "https://wa.me/55" + numero + "?text=" + texto
+
+document.getElementById("resultado").innerHTML =
+"<a href='"+link+"' target='_blank'>Abrir conversa</a>"
+
+}
+
+</script>
+
+</body>
+
+</html>
